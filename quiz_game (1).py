@@ -58,21 +58,38 @@ else:
     print("Incorrect answer!")
     print("Correct answer: Python")
 
+print()
+    
+
+print("Question 4: How many months are there in a year?")
+answer4 = input("Your answer!")
+
+if answer4 == "12":
+    print("Correct answer!")
+    score +=1
+else:
+    print("Incorrect answer!")
+    print("Correct answer: 12")
+
+print()
+
 
 
 print("\nQUIZ RESULTS\n")
 
 
 print("Player Name:", name)
-print("Your Score:", score, "/ 3")
+print("Your Score:", score, "/ 4")
 
 
-if score == 3:
+if score == 4:
     print("Excellent! You answered all questions correctly.")
-elif score == 2:
+elif score == 3:
     print("Good job! You did well.")
+elif score == 2:
+    print("Nice try!.")
 elif score == 1:
-    print("Nice try! Keep practising.")
+    print("Keep Practicing.")
 else:
     print("Don't give up! Try again.")
 
